@@ -6,7 +6,7 @@
 
 ## How to start!
 
-##### -Install our module you will have to download a platform called Prestashop from the official website : 
+##### <span class="material-icons-outlined">maximize</span>Install our module you will have to download a platform called Prestashop from the official website : 
 <a href="https://www.prestashop.com/it" target="_blank" rel="noopener noreferrer">
     <img src="https://www.prestashop.com/sites/all/themes/prestashop/images/logos/logo-fo-prestashop-colors.svg" alt="PrestaShop">
 </a>
