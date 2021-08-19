@@ -17,4 +17,4 @@
 
 ##### -After installing the module: just restart the page, go back to the left menu and click on << Advanced Parameters >> << Local Ambassador Key Gen >>
 
-##### ->Last but not least, Enjoy!
+##### -Last but not least, Enjoy!
