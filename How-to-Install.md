@@ -4,6 +4,8 @@
 
 # Welcome to the FairBnb wiki!
 
+## How to start!
+
 ->To install our module you will have to download a platform called Prestashop from the official website : 
 <a href="https://www.prestashop.com/it">
     <img src="https://www.prestashop.com/sites/all/themes/prestashop/images/logos/logo-fo-prestashop-colors.svg" alt="PrestaShop">
