@@ -8,7 +8,7 @@
 
 ->After installing the platform, and logging in to it. You must click the button << Modules >> and then the words << Manage Modules >>
 
-->After that you just have to click a button in the upper right corner << Upload a form >> and select ours
+->After that you just have to click a button in the upper right corner << Upload a Module >> and select ours
 
 ->After installing the module: just restart the page, go back to the left menu and click on << Advanced Parameters >> << Local Ambassador Key Gen >>
 
