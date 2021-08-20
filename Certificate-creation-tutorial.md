@@ -20,6 +20,6 @@
 ##### - On the front side we give you the possibility to verify the signature, just click on a product to which a signature has been applied and verify it.
 
 
-##### - If a product does not have a signature it will be displayed with "Not availabla" otherwise it will show you the contract and the id_employee of the person who signed it.
+##### - If a product does not have a signature it will be displayed with "Not available" otherwise it will show you the contract and the id_employee of the person who signed it.
 
 
