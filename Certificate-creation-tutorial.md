@@ -26,8 +26,8 @@
 
 # 🏡 Below we show the flow chart🏡
 
-<a href="https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/studioitc/8df5f6bf77f5f5ade5c1c153a1dbc524/raw/e4de72cebb01c92cbb1210cca7bce68a54c71cb8/wiki_github">
-    <img src="https://i.gyazo.com/d3cbbb94d6b5e3ce6a46320dde476f46.png>
+
+<a href="https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/studioitc/907ac091fd5f80e43ea1f0116eb41684/raw/e4de72cebb01c92cbb1210cca7bce68a54c71cb8/wiki_github" target="_blank" rel="noopener noreferrer"><img src="https://i.gyazo.com/d3cbbb94d6b5e3ce6a46320dde476f46.png">
 </a>
 
 
