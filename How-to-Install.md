@@ -12,9 +12,12 @@
 </a>
 
 ##### - After installing the platform, and logging in to it. You must click the button << Modules >> and then the words << Manage Modules >>
+<img src="https://i.gyazo.com/060a2520ff70ebeb70e3bb630020cad9.png" alt="PrestaShop">
 
 ##### - After that you just have to click a button in the upper right corner << Upload a Module >> and select ours
+<img src="https://i.gyazo.com/7c64327a08550cde7b6227a1c2a719da.png" alt="PrestaShop">
 
 ##### - After installing the module: just restart the page, go back to the left menu and click on << Advanced Parameters >> << Local Ambassador Key Gen >>
+<img src="https://i.gyazo.com/3c2b51d3d6a72da67d73cdd4eefb58b0.png" alt="PrestaShop">
 
 ##### - Last but not least, Enjoy!
