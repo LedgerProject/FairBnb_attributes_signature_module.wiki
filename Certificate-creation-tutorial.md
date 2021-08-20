@@ -23,3 +23,5 @@
 ##### - If a product does not have a signature it will be displayed with "Not available" otherwise it will show you the contract and the id_employee of the person who signed it.
 
 
+# 🏡 Below we show the flow chart🏡
+
