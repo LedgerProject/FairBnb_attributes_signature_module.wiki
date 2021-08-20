@@ -1,3 +1,7 @@
+<a href="https://fairbnb.coop/" target="_blank" rel="noopener noreferrer">
+				<picture><source srcset="https://fairbnb.coop/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2020/03/FAIRBNB_new-logo@2x.png.webp" type="image/webp"><img src="https://fairbnb.coop/wp-content/uploads/2020/03/FAIRBNB_new-logo@2x.png" alt="Fairbnb.coop - Community powered tourism" id="logo" data-height-percentage="55" class="webpexpress-processed" data-actual-width="1905" data-actual-height="356.141"></picture>
+</a>
+
 # Certificate creation tutorial
 
 ## Backend
